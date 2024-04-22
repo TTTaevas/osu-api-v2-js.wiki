@@ -90,8 +90,8 @@ Please note that not only may those tables contain mistakes or be outdated, they
 
 | News Endpoints       | osu-api-v2-js v1.0.3 | osu.js v2.0.4 | osu-api-extended v2.7.0 |
 |----------------------|----------------------|---------------|-------------------------|
-|  GET `/news`         | ✅                   | ✅            | ❌                      |
-|  GET `/news/{news}`  | ✅                   | ✅            | ❌                      |
+|  GET `/news`         | ✅                   | ✅            | ✅                      |
+|  GET `/news/{news}`  | ✅                   | ✅            | ✅                      |
 
 | Notification Endpoints            | osu-api-v2-js v1.0.3 | osu.js v2.0.4 | osu-api-extended v2.7.0 |
 |-----------------------------------|----------------------|---------------|-------------------------|
